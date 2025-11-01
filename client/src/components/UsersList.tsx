@@ -5,8 +5,8 @@ import ListItemText from "@mui/material/ListItemText";
 import CircularProgress from "@mui/material/CircularProgress";
 import Alert from "@mui/material/Alert";
 import Box from "@mui/material/Box";
-import axios from "../api/client";
-import { User } from "../types";
+import axios from "../api/client.js";
+import { User } from "../types.js";
 
 const UsersList: React.FC = () => {
   const [users, setUsers] = useState<User[] | null>(null);
